@@ -1,312 +1,236 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Oluwaseyi Salisu</title>
+  <meta name="description" content="Oluwaseyi Salisu, software engineer graduating from Towson University in May 2027. Projects in software testing, machine learning and full-stack development.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="mediaqueries.css" />
-  <link rel="icon" type="image/x-icon" href="./assets/Untitled design (1)-jukebox-bg-removed.png">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="script.js" defer></script>
+  <link rel="icon" type="image/png" href="./assets/Untitled design (1)-jukebox-bg-removed.png">
 </head>
 <body>
 
-  <!-- CURSORS -->
-  <div class="cursor" id="cursor"></div>
-  <div class="cursor-ring" id="cursorRing"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- DESKTOP NAV -->
-  <nav id="desktop-nav">
-    <div class="logo">OS<span>.</span></div>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-
-  <!-- HAMBURGER NAV -->
-  <nav id="hamburger-nav">
-    <div class="logo">OS<span>.</span></div>
-    <div class="hamburger-menu">
-      <div class="hamburger-icon" onclick="toggleMenu()">
-        <span></span><span></span><span></span>
-      </div>
-      <ul class="menu-links">
-        <li><a href="#about"      onclick="toggleMenu()">About</a></li>
-        <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-        <li><a href="#projects"   onclick="toggleMenu()">Projects</a></li>
-        <li><a href="#contact"    onclick="toggleMenu()">Contact</a></li>
+  <header class="site-nav">
+    <a class="site-name" href="#top">Oluwaseyi Salisu</a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="nav-resume" href="./assets/Oluwaseyi_Salisu_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
       </ul>
-    </div>
-  </nav>
-
-  <!-- PROFILE -->
-  <section id="profile">
-    <div class="profile-glow"></div>
-    <div class="section__pic-container">
-      <img
-        src="./assets/IMG_6808.jpeg"
-        alt="Oluwaseyi Salisu"
-        class="profile-pic"
-        onerror="this.parentElement.style.background='var(--surface)'"
-      />
-    </div>
-    <div class="section__text">
-      <p class="section__text__p1">Towson University &nbsp;·&nbsp; Class of 2027</p>
-      <h1 class="title">
-        Oluwaseyi<br>
-        <span class="serif-word">Samuel</span>&nbsp;<span class="accent-word">Salisu</span>
-      </h1>
-      <p class="section__text__p2">Computer Science Major</p>
-      <div class="btn-container">
-        <button class="btn btn-color-1" onclick="window.open('./assets/Oluwaseyi_Salisu_Resume.pdf')">Resume</button>
-        <button class="btn btn-color-2" onclick="location.href='#contact'">Contact</button>
-      </div>
-      <div id="socials-container">
-        <img
-          src="./assets/linkedin.png"
-          alt="LinkedIn"
-          class="icon"
-          onclick="location.href='https://www.linkedin.com/in/oluwaseyi-salisu/'"
-        />
-        <img
-          src="./assets/github.png"
-          alt="GitHub"
-          class="icon"
-          onclick="location.href='https://github.com/iiamseyi'"
-        />
-      </div>
-    </div>
-  </section>
-
-  <!-- MARQUEE -->
-  <div class="marquee-strip">
-    <div class="marquee-inner">
-      <span>Software Engineering</span><span class="dot"> ✦ </span>
-      <span>Full-Stack AI</span><span class="dot"> ✦ </span>
-      <span>Java · Python · JavaScript</span><span class="dot"> ✦ </span>
-      <span>Machine Learning</span><span class="dot"> ✦ </span>
-      <span>Towson University</span><span class="dot"> ✦ </span>
-      <span>Headstarter Fellow</span><span class="dot"> ✦ </span>
-      <span>Open to Opportunities</span><span class="dot"> ✦ </span>
-      <span>Software Engineering</span><span class="dot"> ✦ </span>
-      <span>Full-Stack AI</span><span class="dot"> ✦ </span>
-      <span>Java · Python · JavaScript</span><span class="dot"> ✦ </span>
-      <span>Machine Learning</span><span class="dot"> ✦ </span>
-      <span>Towson University</span><span class="dot"> ✦ </span>
-      <span>Headstarter Fellow</span><span class="dot"> ✦ </span>
-      <span>Open to Opportunities</span><span class="dot"> ✦ </span>
-    </div>
-  </div>
-
-  <!-- ABOUT -->
-  <section id="about">
-    <p class="section-label reveal">01 — Profile</p>
-    <p class="title reveal">About <em>Me</em></p>
-    <div class="section-container">
-      <div class="section__pic-container reveal">
-        <img
-          src="./assets/instagram1-228.jpg"
-          alt="About Oluwaseyi"
-          class="about-pic"
-        />
-      </div>
-      <div class="about-details-container">
-        <div class="about-containers reveal">
-          <div class="details-container">
-            <img src="./assets/experience.png" alt="Experience" class="icon"/>
-            <h3>Experience</h3>
-            <p>1+ Years<br/>Computer Science</p>
-          </div>
-          <div class="details-container">
-            <img src="./assets/education.png" alt="Education" class="icon"/>
-            <h3>Education</h3>
-            <p>Towson University<br/>Computer Science</p>
-          </div>
-        </div>
-        <div class="text-container reveal">
-          <p class="about-text-p">
-            I'm <strong>Oluwaseyi Samuel Salisu</strong>, a  junior at Towson University pursuing a B.S. 
-            in Computer Science with a Software Engineering concentration. I carry a 3.73 GPA 
-            and have earned Dean's List every semester I've been enrolled.
-          </p>
-          <p class="about-text-p">
-            I've built and deployed <strong>full-stack AI applications</strong>
-            across internships and independent projects. From RAG pipelines analyzing nearly 45,000 
-            news articles to ML agents that cut workflow time by 30%. My stack spans React, Next.js, Spring Boot, 
-            Python, and the OpenAI and Gemini APIs.
-          </p>
-          <p class="about-text-p">
-            Outside of code I serve as a <strong>Resident Assistant</strong> at Towson, play basketball, stay active in the gym, 
-            and grind through Japanese on Duolingo. I believe the same discipline that builds a great athlete builds a great engineer.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <p class="section-label reveal">02 — Toolkit</p>
-    <p class="title reveal">My <em>Experience</em></p>
-    <div class="experience-details-container">
-      <div class="about-containers experience-details-container">
-
-        <div class="details-container">
-          <h2 class="experience-sub-title">Languages &amp; <span>Frontend</span></h2>
-          <div class="article-container reveal">
-            <article>
-              <img src="./assets/checkmark.png" alt="check" class="icon"/>
-              <div><h3>Java</h3><p>Intermediate</p></div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="check" class="icon"/>
-              <div><h3>Python</h3><p>Intermediate</p></div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="check" class="icon"/>
-              <div><h3>JavaScript / TS</h3><p>Intermediate</p></div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="check" class="icon"/>
-              <div><h3>C++</h3><p>Basic</p></div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="check" class="icon"/>
-              <div><h3>HTML / CSS</h3><p>Intermediate</p></div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="check" class="icon"/>
-              <div><h3>React.js</h3><p>Intermediate</p></div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="check" class="icon"/>
-              <div><h3>Next.js</h3><p>Intermediate</p></div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="check" class="icon"/>
-              <div><h3>Tailwind CSS</h3><p>Intermediate</p></div>
-            </article>
-          </div>
-        </div>
-
-        <div class="details-container">
-          <h2 class="experience-sub-title">Backend, AI &amp; <span>Tools</span></h2>
-          <div class="article-container reveal">
-            <article>
-              <img src="./assets/checkmark.png" alt="check" class="icon"/>
-              <div><h3>Spring Boot</h3><p>Intermediate</p></div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="check" class="icon"/>
-              <div><h3>Node / Express</h3><p>Intermediate</p></div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="check" class="icon"/>
-              <div><h3>MongoDB / PostgreSQL</h3><p>Intermediate</p></div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="check" class="icon"/>
-              <div><h3>Firebase / Firestore</h3><p>Intermediate</p></div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="check" class="icon"/>
-              <div><h3>OpenAI / Gemini API</h3><p>Intermediate</p></div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="check" class="icon"/>
-              <div><h3>FAISS / RAG / NLP</h3><p>Intermediate</p></div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="check" class="icon"/>
-              <div><h3>Git / GitHub</h3><p>Proficient</p></div>
-            </article>
-            <article>
-              <img src="./assets/checkmark.png" alt="check" class="icon"/>
-              <div><h3>Vercel / CI-CD</h3><p>Intermediate</p></div>
-            </article>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects">
-    <p class="section-label reveal">03 — Work</p>
-    <p class="title reveal">Recent <em>Projects</em></p>
-    <div class="experience-details-container">
-      <div class="about-containers">
-
-        <div class="details-container color-container reveal">
-          <div class="article-container">
-            <img src="./assets/istockphoto.jpg" alt="PQ-ACE" class="project-img"/>
-          </div>
-          <h2 class="project-title">PQ-ACE</h2>
-          <div class="btn-container">
-            <button class="btn project-btn btn-color-2" onclick="location.href='https://github.com/oluwaseyi-salisu'">GitHub</button>
-            <button class="btn project-btn btn-color-2" onclick="location.href='https://stzn-fbzo.vercel.app/'">Live Demo</button>
-          </div>
-        </div>
-
-        <div class="details-container color-container reveal">
-          <div class="article-container">
-            <img src="./assets/Screenshot 2024-08-25 104950.png" alt="CleverCards AI" class="project-img"/>
-          </div>
-          <h2 class="project-title">CleverCards AI</h2>
-          <div class="btn-container">
-            <button class="btn project-btn btn-color-2" onclick="location.href='https://github.com/oluwaseyi-salisu'">GitHub</button>
-            <button class="btn project-btn btn-color-2" onclick="location.href='https://clever-cards-ai.vercel.app'">Live Demo</button>
-          </div>
-        </div>
-
-        <div class="details-container color-container reveal">
-          <div class="article-container">
-            <img src="./assets/images.png" alt="Fake News Forensic" class="project-img"/>
-          </div>
-          <h2 class="project-title">Fake News Forensic</h2>
-          <div class="btn-container">
-            <button class="btn project-btn btn-color-2" onclick="location.href='https://github.com/oluwaseyi-salisu'">GitHub</button>
-            <button class="btn project-btn btn-color-2" onclick="location.href='https://www.kaggle.com/code/oluwaseyisalisu/fake-news-forensic'">Live Demo</button>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact">
-    <p class="section-label reveal">04 — Connect</p>
-    <p class="title reveal">Get In <em>Touch</em></p>
-    <div class="contact-info-upper-container reveal">
-      <div class="contact-info-container">
-        <img src="./assets/email.png" alt="Email" class="icon contact-icon email-icon"/>
-        <p><a href="mailto:oluwaseyisalisu1@gmail.com">oluwaseyisalisu1@gmail.com</a></p>
-      </div>
-      <div class="contact-info-container">
-        <img src="./assets/linkedin.png" alt="LinkedIn" class="icon contact-icon"/>
-        <p><a href="https://www.linkedin.com/in/oluwaseyi-salisu/" target="_blank">LinkedIn</a></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
     </nav>
-    <p>Copyright &copy; 2025 <span>Oluwaseyi Salisu</span>. All Rights Reserved.</p>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" id="top">
+      <img class="hero-photo" src="./assets/IMG_6808.jpeg" alt="Portrait of Oluwaseyi Salisu" width="128" height="128">
+      <div class="hero-text">
+        <h1>Oluwaseyi Salisu</h1>
+        <p class="hero-role">Software engineer finishing a B.S. in Computer Science at Towson University, May 2027.</p>
+
+        <div class="diff">
+          <p class="diff-hunk" aria-hidden="true">@@ about.md @@</p>
+          <p class="diff-line diff-del"><span class="diff-sign" aria-hidden="true">−</span><span><del>writes code and hopes it works</del></span></p>
+          <p class="diff-line diff-add"><span class="diff-sign" aria-hidden="true">+</span><span><ins id="diff-add-text">writes code, then tries to break it</ins></span></p>
+        </div>
+
+        <div class="lens" role="group" aria-labelledby="lens-label">
+          <p class="lens-label" id="lens-label">Show my work in</p>
+          <div class="lens-buttons">
+            <button type="button" data-lens="all" aria-pressed="true">All</button>
+            <button type="button" data-lens="ai" aria-pressed="false">AI</button>
+            <button type="button" data-lens="research" aria-pressed="false">Research</button>
+            <button type="button" data-lens="full-stack" aria-pressed="false">Full-stack</button>
+            <button type="button" data-lens="testing" aria-pressed="false">Testing</button>
+          </div>
+          <p class="lens-status" aria-live="polite"></p>
+        </div>
+
+        <p class="hero-creds">Business intelligence intern at Johnson &amp; Johnson Technology, research assistant in software testing, AWS Certified Cloud Practitioner, 3.74 GPA.</p>
+
+        <ul class="hero-actions">
+          <li><a class="button button-primary" href="mailto:oluwaseyisalisu1@gmail.com"><svg class="btn-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>Email me</a></li>
+          <li><a class="button" href="./assets/Oluwaseyi_Salisu_Resume.pdf" target="_blank" rel="noopener"><svg class="btn-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Resume</a></li>
+          <li><a class="button" href="https://github.com/iiamSeyi"><img class="btn-icon" src="./assets/icons/github.svg" alt="" width="18" height="18">GitHub</a></li>
+          <li><a class="button" href="https://www.linkedin.com/in/oluwaseyi-salisu/"><img class="btn-icon" src="./assets/icons/linkedin.svg" alt="" width="18" height="18">LinkedIn</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <h2 class="section-name" id="experience-title"><svg class="section-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg>Experience</h2>
+      <ol class="section-body timeline">
+        <li class="entry" data-lens="ai">
+          <p class="entry-when">May – Aug 2026</p>
+          <div>
+            <h3 class="entry-title"><img class="entry-logo" src="./assets/logos/jnj.png" alt="" width="32" height="32">Johnson &amp; Johnson Technology</h3>
+            <p class="entry-role">Business Intelligence Analyst Intern</p>
+            <ul class="lens-tags" aria-label="Areas"><li data-tag="ai">AI</li></ul>
+            <p>Built a Copilot Studio agent that answers plain-language questions about roughly 200 backlog items. Two managers adopted it, and backlog review went from an hour to 15 minutes. Also built Power BI dashboards for End User Services.</p>
+          </div>
+        </li>
+        <li class="entry" data-lens="research testing">
+          <p class="entry-when">Mar 2026 – now</p>
+          <div>
+            <h3 class="entry-title"><img class="entry-logo" src="./assets/logos/towson.png" alt="" width="32" height="32">Towson University</h3>
+            <p class="entry-role">Undergraduate Research Assistant</p>
+            <ul class="lens-tags" aria-label="Areas"><li data-tag="research">Research</li><li data-tag="testing">Testing</li></ul>
+            <p>Building a Docker-based GitHub Action that runs mutation testing on Java projects and prepares the results for a machine-learning model that spots equivalent mutants.</p>
+          </div>
+        </li>
+        <li class="entry" data-lens="full-stack ai">
+          <p class="entry-when">Jul – Sep 2024</p>
+          <div>
+            <h3 class="entry-title"><img class="entry-logo" src="./assets/logos/headstarter.png" alt="" width="32" height="32">Headstarter AI</h3>
+            <p class="entry-role">Software Engineer Fellow</p>
+            <ul class="lens-tags" aria-label="Areas"><li data-tag="full-stack">Full-stack</li><li data-tag="ai">AI</li></ul>
+            <p>Built three projects across frontend, backend, cloud and machine learning, and presented them to large audiences.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <h2 class="section-name" id="projects-title"><svg class="section-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 19a5 5 0 0 1-5-5v8"/><path d="M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v5"/><circle cx="13" cy="12" r="2"/><circle cx="20" cy="19" r="2"/></svg>Projects</h2>
+      <div class="section-body">
+
+        <article class="project" data-lens="research testing ai">
+          <h3>Flaky Test Prediction Without Reruns</h3>
+          <p class="project-context">Research project with a 5-person team at Towson University, Feb – May 2026</p>
+          <ul class="lens-tags" aria-label="Areas"><li data-tag="research">Research</li><li data-tag="testing">Testing</li><li data-tag="ai">AI</li></ul>
+          <p>Predicts whether a Java test is flaky from its source code alone, so nobody has to rerun the suite to find out. I led feature engineering and the pipeline: a static analysis extractor that produced 46 features for 12,699 tests across 24 open-source projects.</p>
+          <p class="project-result">F1 of 0.667, against 0.480 for the best history-based baseline.</p>
+          <p class="project-stack">Python, LightGBM, SMOTE, AST parsing</p>
+          <ul class="project-links">
+            <li><a href="https://github.com/RellDoesCode/cosc490-flaky-test-predictor">Code on GitHub</a></li>
+          </ul>
+        </article>
+
+        <article class="project" data-lens="full-stack ai testing">
+          <h3>Student Task Manager</h3>
+          <p class="project-context">Team CODE-J class project, Sep – Dec 2025, rebuilt solo afterwards</p>
+          <ul class="lens-tags" aria-label="Areas"><li data-tag="full-stack">Full-stack</li><li data-tag="ai">AI</li><li data-tag="testing">Testing</li></ul>
+          <p>Ranks a student’s assignments by deadline and priority, then uses the Claude API to re-rank them and plan a weekly study schedule. If the AI is unavailable, the ranking still works on its own. Includes JWT sign-in, with each user’s data kept separate.</p>
+          <p class="project-result">136 backend tests and 13 frontend tests.</p>
+          <p class="project-stack">React, Spring Boot, MongoDB Atlas, Claude API, Docker Compose</p>
+          <ul class="project-links">
+            <li><a href="https://github.com/iiamSeyi/student-task-manager">Code on GitHub</a></li>
+          </ul>
+        </article>
+
+        <article class="project" data-lens="research testing">
+          <h3>Equivalent Mutant Classifier</h3>
+          <p class="project-context">Undergraduate research at Towson University, Mar 2026 – now</p>
+          <ul class="lens-tags" aria-label="Areas"><li data-tag="research">Research</li><li data-tag="testing">Testing</li></ul>
+          <p>A GitHub Action that runs PIT mutation testing on Java projects and filters out equivalent mutants, the changes no test could ever catch, to give a more honest mutation score. It tests itself in CI on every push.</p>
+          <p class="project-result">86% raw mutation score across 36 mutants on the sample project, with 5 configurable inputs and 5 outputs.</p>
+          <p class="project-stack">Docker, GitHub Actions, PIT, Python, Java, Word2Vec</p>
+          <ul class="project-links">
+            <li><a href="https://github.com/iiamSeyi/mutant-classifier-action">Code on GitHub</a></li>
+          </ul>
+        </article>
+
+        <article class="project" data-lens="ai">
+          <h3>Fake News Forensic</h3>
+          <p class="project-context">Solo capstone for the Kaggle Gen AI Intensive, Mar – Apr 2025</p>
+          <ul class="lens-tags" aria-label="Areas"><li data-tag="ai">AI</li></ul>
+          <p>Checks news claims against a library of 44,898 articles and writes summaries grounded in the articles it retrieves, using OpenAI GPT-4, Google Gemini and live results from NewsAPI.</p>
+          <p class="project-result">93% retrieval accuracy.</p>
+          <p class="project-stack">Python, FAISS, embeddings, retrieval-augmented generation</p>
+          <ul class="project-links">
+            <li><a href="https://github.com/iiamSeyi/Fake-News-Forensic">Code on GitHub</a></li>
+            <li><a href="https://www.kaggle.com/code/oluwaseyisalisu/fake-news-forensic">Notebook on Kaggle</a></li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <h2 class="section-name" id="skills-title"><svg class="section-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></svg>Skills</h2>
+      <dl class="section-body skills">
+        <div>
+          <dt>Languages</dt>
+          <dd>
+            <ul class="tools"><li><img src="./assets/icons/java.svg" alt="" width="20" height="20">Java</li><li><img src="./assets/icons/python.svg" alt="" width="20" height="20">Python</li><li><img src="./assets/icons/javascript.svg" alt="" width="20" height="20">JavaScript</li><li><img src="./assets/icons/rust.svg" alt="" width="20" height="20">Rust</li><li><img src="./assets/icons/html5.svg" alt="" width="20" height="20">HTML</li><li><img src="./assets/icons/css3.svg" alt="" width="20" height="20">CSS</li></ul>
+            <p class="tools-more">Also SQL</p>
+          </dd>
+        </div>
+        <div>
+          <dt>Backend, cloud and databases</dt>
+          <dd>
+            <ul class="tools"><li><img src="./assets/icons/spring.svg" alt="" width="20" height="20">Spring Boot</li><li><img src="./assets/icons/nodejs.svg" alt="" width="20" height="20">Node.js</li><li><img src="./assets/icons/express.svg" alt="" width="20" height="20">Express</li><li><img src="./assets/icons/mysql.svg" alt="" width="20" height="20">MySQL</li><li><img src="./assets/icons/mongodb.svg" alt="" width="20" height="20">MongoDB Atlas</li><li><img src="./assets/icons/firebase.svg" alt="" width="20" height="20">Firebase</li><li><img src="./assets/icons/amazonwebservices.svg" alt="" width="20" height="20">AWS</li><li><img src="./assets/icons/docker.svg" alt="" width="20" height="20">Docker</li></ul>
+            <p class="tools-more">Also Spring Security, REST APIs, JWT, Docker Compose</p>
+          </dd>
+        </div>
+        <div>
+          <dt>Frontend and data</dt>
+          <dd>
+            <ul class="tools"><li><img src="./assets/icons/react.svg" alt="" width="20" height="20">React</li><li><img src="./assets/icons/nextjs.svg" alt="" width="20" height="20">Next.js</li><li><img src="./assets/icons/tailwindcss.svg" alt="" width="20" height="20">Tailwind CSS</li><li><img src="./assets/icons/materialui.svg" alt="" width="20" height="20">Material UI</li><li><img src="./assets/icons/powerbi.svg" alt="" width="20" height="20">Power BI</li></ul>
+            <p class="tools-more">Also DAX</p>
+          </dd>
+        </div>
+        <div>
+          <dt>AI and machine learning</dt>
+          <dd>
+            <ul class="tools"><li><img src="./assets/icons/claude.svg" alt="" width="20" height="20">Claude</li><li><img src="./assets/icons/openai.svg" alt="" width="20" height="20">OpenAI</li><li><img src="./assets/icons/googlegemini.svg" alt="" width="20" height="20">Gemini</li><li><img src="./assets/icons/scikitlearn.svg" alt="" width="20" height="20">scikit-learn</li><li><img src="./assets/icons/pandas.svg" alt="" width="20" height="20">Pandas</li><li><img src="./assets/icons/numpy.svg" alt="" width="20" height="20">NumPy</li></ul>
+            <p class="tools-more">Also Copilot Studio, RAG, embeddings, FAISS, Word2Vec, LightGBM, XGBoost</p>
+          </dd>
+        </div>
+        <div>
+          <dt>Testing and CI/CD</dt>
+          <dd>
+            <ul class="tools"><li><img src="./assets/icons/junit.svg" alt="" width="20" height="20">JUnit</li><li><img src="./assets/icons/vitest.svg" alt="" width="20" height="20">Vitest</li><li><img src="./assets/icons/githubactions.svg" alt="" width="20" height="20">GitHub Actions</li><li><img src="./assets/icons/maven.svg" alt="" width="20" height="20">Maven</li><li><img src="./assets/icons/git.svg" alt="" width="20" height="20">Git</li></ul>
+            <p class="tools-more">Also test-driven development, Mockito, PIT mutation testing</p>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section" id="leadership" aria-labelledby="leadership-title">
+      <h2 class="section-name" id="leadership-title"><svg class="section-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg>Leadership</h2>
+      <div class="section-body leadership">
+        <div>
+          <h3>National Society of Black Engineers, Towson chapter</h3>
+          <p class="entry-role">Corporate Relations Officer, May 2026 – now</p>
+          <p>Run outreach to recruiters and companies, bring in engineers as speakers, and hosted an interview-prep workshop for 20+ students.</p>
+        </div>
+        <div>
+          <h3>Barton House, Towson University</h3>
+          <p class="entry-role">Resident Assistant, Aug 2025 – now</p>
+          <p>Support a community of 40+ residents and run at least five programs each semester.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <h2 class="section-name" id="contact-title"><svg class="section-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>Contact</h2>
+      <div class="section-body contact">
+        <p class="contact-lead">I’m looking for new-grad software engineering roles starting in 2027.</p>
+        <p class="contact-email"><a href="mailto:oluwaseyisalisu1@gmail.com">oluwaseyisalisu1@gmail.com</a></p>
+        <ul class="contact-links">
+          <li><a href="https://www.linkedin.com/in/oluwaseyi-salisu/"><img class="btn-icon" src="./assets/icons/linkedin.svg" alt="" width="18" height="18">LinkedIn</a></li>
+          <li><a href="https://github.com/iiamSeyi"><img class="btn-icon" src="./assets/icons/github.svg" alt="" width="18" height="18">GitHub</a></li>
+          <li><a href="./assets/Oluwaseyi_Salisu_Resume.pdf" target="_blank" rel="noopener"><svg class="btn-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Resume (PDF)</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Oluwaseyi Salisu</p>
   </footer>
 
-  <script src="script.js"></script>
 </body>
 </html>
